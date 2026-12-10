@@ -27,3 +27,15 @@ version = "5.1.5"
 os = ["windows"]
 # https://github.com/ScoopInstaller/Versions/blob/master/bucket/lua51.json
 platforms.windows-x64.url = "https://downloads.sourceforge.net/project/luabinaries/5.1.5/Tools%20Executables/lua-5.1.5_Win64_bin.zip"
+
+[tools."github:Kampfkarren/selene"]
+version = "latest"
+# selene release 中仅支持 linux/windows/macos，其它 arch 不支持
+os = ["linux/x86_64", "windows/x86_64"]
+# release zip 包无 x 权限，使用 rename_exe 保证添加 x 权限，同时避免
+# windows 被重命名
+rename_exe = { "selene" = "selene" }
+
+[env]
+# 在非 x64 中跳过 selene 检查
+SKIP = { default = "{%if arch() != 'x64'%}selene{%endif%}" }

@@ -84,6 +84,14 @@ repos:
         stages: [commit-msg]
         language: system
         priority: *lint
+      - id: selene
+        name: selene
+        description: A blazing-fast modern Lua linter written in Rust
+        entry: selene
+        args: [--quiet]
+        language: system
+        types: [lua]
+        priority: *lint
       ## format ##
       - id: prettier
         name: prettier

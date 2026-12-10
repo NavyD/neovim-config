@@ -49,6 +49,29 @@ url = "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_
 url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/384924919"
 provenance = "github-attestations"
 
+[[tools."github:Kampfkarren/selene"]]
+version = "0.33.0"
+backend = "github:Kampfkarren/selene"
+specifiers = ["latest"]
+
+[tools."github:Kampfkarren/selene"."platforms.linux-x64"]
+checksum = "sha256:713a9c35758e51ca008a00f6fdc2bdfe36504a04212f06e63013fa5a6fe41168"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-linux.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219134"
+
+[tools."github:Kampfkarren/selene"."platforms.linux-x64-musl"]
+checksum = "sha256:713a9c35758e51ca008a00f6fdc2bdfe36504a04212f06e63013fa5a6fe41168"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-linux.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219134"
+
+[tools."github:Kampfkarren/selene"."platforms.windows-x64"]
+checksum = "sha256:6f8f04a0958bc2a68ba7c2498db38395f31621c871d9a39a34d3d864e6b12795"
+checksum_source = "mise-versions"
+url = "https://github.com/Kampfkarren/selene/releases/download/0.33.0/selene-0.33.0-windows.zip"
+url_api = "https://api.github.com/repos/Kampfkarren/selene/releases/assets/814219348"
+
 [[tools."github:editorconfig-checker/editorconfig-checker"]]
 version = "3.11.3"
 backend = "github:editorconfig-checker/editorconfig-checker"
@@ -144,36 +167,6 @@ version = "3.12.2"
 backend = "github:luarocks/luarocks"
 specifiers = ["3.12"]
 
-[tools."github:luarocks/luarocks"."platforms.linux-arm64"]
-checksum = "sha256:b0e0c85205841ddd7be485f53d6125766d18a81d226588d2366931e9a1484492"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2.tar.gz"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760372"
-
-[tools."github:luarocks/luarocks"."platforms.linux-arm64-musl"]
-checksum = "sha256:b0e0c85205841ddd7be485f53d6125766d18a81d226588d2366931e9a1484492"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2.tar.gz"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760372"
-
-[tools."github:luarocks/luarocks"."platforms.linux-x64"]
-checksum = "sha256:c459bda7773e09bf1b30d162699621863df406d3c832dbe30170daada43679e8"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2-linux-x86_64.zip"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760359"
-
-[tools."github:luarocks/luarocks"."platforms.linux-x64-musl"]
-checksum = "sha256:c459bda7773e09bf1b30d162699621863df406d3c832dbe30170daada43679e8"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2-linux-x86_64.zip"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760359"
-
-[tools."github:luarocks/luarocks"."platforms.macos-arm64"]
-checksum = "sha256:b0e0c85205841ddd7be485f53d6125766d18a81d226588d2366931e9a1484492"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2.tar.gz"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760372"
-
-[tools."github:luarocks/luarocks"."platforms.macos-x64"]
-checksum = "sha256:b0e0c85205841ddd7be485f53d6125766d18a81d226588d2366931e9a1484492"
-url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2.tar.gz"
-url_api = "https://api.github.com/repos/luarocks/luarocks/releases/assets/267760372"
-
 [tools."github:luarocks/luarocks"."platforms.windows-x64"]
 checksum = "sha256:735f478c529aca5c52f16913b47b5a25dff8c1fb399cd3dbe179a73841d1bad7"
 url = "https://github.com/luarocks/luarocks/releases/download/v3.12.2/luarocks-3.12.2-win32.zip"
@@ -225,6 +218,7 @@ backend = "http:lua"
 specifiers = ["5.1.5"]
 
 [tools."http:lua"."platforms.windows-x64"]
+checksum = "sha256:5f34cf7d40a20a587ea351482a4207d93b92ef6f1983e910a13338253819fe93"
 url = "https://downloads.sourceforge.net/project/luabinaries/5.1.5/Tools%20Executables/lua-5.1.5_Win64_bin.zip"
 
 [[tools.markdownlint-cli2]]
@@ -232,39 +226,6 @@ version = "0.23.3"
 aube = { path = ".mise/locks/markdownlint-cli2/0.23.3", digest = "sha256:66eb146ec44a1c263abb9ad3d72184c4f820b95eca7815e8f7475945425f45d6" }
 backend = "npm:markdownlint-cli2"
 specifiers = ["latest"]
-
-[[tools.node]]
-version = "26.10.0"
-backend = "core:node"
-specifiers = ["26"]
-
-[tools.node."platforms.linux-arm64"]
-checksum = "sha256:423a41bff8e2a2fa15e702fefe2919ef95823b2378744daccb8439302534b44f"
-url = "https://nodejs.org/dist/v26.10.0/node-v26.10.0-linux-arm64.tar.gz"
-
-[tools.node."platforms.linux-arm64-musl"]
-checksum = "sha256:d26027bff3197050d2a2b0bfa151b18e8378ed81affa2bf5093804db158979b6"
-url = "https://unofficial-builds.nodejs.org/download/release/v26.10.0/node-v26.10.0-linux-arm64-musl.tar.gz"
-
-[tools.node."platforms.linux-x64"]
-checksum = "sha256:cb5c9ce9c80d7b8821e3a258543c71b939138cf17c74d5cc44bbe85d6dbc5ad8"
-url = "https://nodejs.org/dist/v26.10.0/node-v26.10.0-linux-x64.tar.gz"
-
-[tools.node."platforms.linux-x64-musl"]
-checksum = "sha256:e42da94821b9422eb76bf5aaf4de0977e04ba320b8aff6148d895a94b08ee223"
-url = "https://unofficial-builds.nodejs.org/download/release/v26.10.0/node-v26.10.0-linux-x64-musl.tar.gz"
-
-[tools.node."platforms.macos-arm64"]
-checksum = "sha256:751fdf7439f115d87ee2a8f3f18c065b6151852068e3e666ac60ac2996f75ac9"
-url = "https://nodejs.org/dist/v26.10.0/node-v26.10.0-darwin-arm64.tar.gz"
-
-[tools.node."platforms.macos-x64"]
-checksum = "sha256:ebbe9ab9b58ad6bb54390d6e2c862c1afa7d4475fb7e8ae8146acde211bf70df"
-url = "https://nodejs.org/dist/v26.10.0/node-v26.10.0-darwin-x64.tar.gz"
-
-[tools.node."platforms.windows-x64"]
-checksum = "sha256:9fef7eca6743a6b910989cd8e78712376b394fcb9b6e1e9c44a0799a287f90c5"
-url = "https://nodejs.org/dist/v26.10.0/node-v26.10.0-win-x64.zip"
 
 [[tools.node]]
 version = "26.10.0"

@@ -1,0 +1,56 @@
+base: lua51
+
+globals:
+  # custom
+  Snacks:
+    any: true
+  LazyVim:
+    any: true
+  jit:
+    any: true
+  # 引用参考配置
+  # https://github.com/MeanderingProgrammer/render-markdown.nvim/blob/d0eec75532054052517b493f70d9e804fb40a35c/neovim.yml
+  vim:
+    any: true
+  vim.print:
+    args:
+      - type: ...
+    deprecated:
+      message: accidental print
+  print:
+    args:
+      - type: ...
+    deprecated:
+      message: accidental print
+  describe:
+    args:
+      - type: string
+      - type: function
+  it:
+    args:
+      - type: string
+      - type: function
+  before_each:
+    args:
+      - type: function
+  assert.same:
+    args:
+      - type: any
+      - type: any
+      - type: string
+        required: false
+  assert.is_true:
+    args:
+      - type: bool
+      - type: string
+        required: false
+  assert.is_false:
+    args:
+      - type: bool
+      - type: string
+        required: false
+  assert.not_nil:
+    args:
+      - type: any
+      - type: string
+        required: false

@@ -79,4 +79,9 @@ return {
       },
     },
   },
+  {
+    "mfussenegger/nvim-lint",
+    ---@type LazyVimLintOpts
+    opts = { linters_by_ft = { lua = { "selene" } } },
+  },
 }
