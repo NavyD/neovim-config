@@ -4,11 +4,10 @@ return {
     -- A Neovim plugin for changing keyword case.
     -- https://github.com/gregorias/coerce.nvim
     "gregorias/coerce.nvim",
-    version = "*",
+    version = "^6",
     event = "VeryLazy",
     dependencies = {
-      { "gregorias/coop.nvim", lazy = true },
-      { "folke/which-key.nvim" },
+      { "folke/which-key.nvim", optional = true },
     },
     ---@module 'coerce'
     ---@param opts CoerceConfigUser
@@ -25,20 +24,20 @@ return {
         -- },
         {
           -- NOTE: 需要快速按下
-          "cm",
+          "cr",
           group = "+Coerce word",
           expand = wke.normal_mode,
           mode = "n",
         },
         -- 不能用 gc 会占用默认的 gc 注释功能
         {
-          "gzcm",
+          "gcr",
           group = "+Coerce motion",
           expand = wke.motion_mode,
           mode = "n",
         },
         {
-          "gzcm",
+          "gcr",
           group = "+Coerce visual",
           expand = wke.visual_mode,
           mode = "x",
