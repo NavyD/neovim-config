@@ -1,6 +1,11 @@
 -- NOTE: require('xxx'), vim.iter():map 等无法补全
 local emmyluals_enabled = false
 
+local uname, uname_err, _ = vim.uv.os_uname()
+if not uname then
+  error("uname error: " .. (uname_err or ""))
+end
+
 -- feature: emmylua-analyzer support
 -- https://github.com/folke/lazydev.nvim/issues/86
 ---@module 'lazy'
@@ -82,6 +87,13 @@ return {
   {
     "mfussenegger/nvim-lint",
     ---@type LazyVimLintOpts
-    opts = { linters_by_ft = { lua = { "selene" } } },
+    opts = {
+      linters_by_ft = {
+        -- selene 只支持 linux/windows/macos，在 arm64 linux 中不支持预编译 bin
+        lua = (uname.machine == "x86_64" or uname.sysname == "Darwin") and {
+          "selene",
+        } or {},
+      },
+    },
   },
 }
