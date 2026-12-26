@@ -77,6 +77,7 @@ require("lazy").setup({
     notify = false,
     frequency = 60 * 60 * 24 * 7,
   }, -- automatically check for plugin updates
+  concurrency = math.max(4, math.ceil(vim.uv.available_parallelism() / 2)),
   performance = {
     rtp = {
       -- disable some rtp plugins
